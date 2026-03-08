@@ -1,0 +1,56 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient( #cb1f58, #f8bbd0);
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #130e10;
+  margin-top: 20px;
+}
+
+.hlo{
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border: 6px solid #2e1bd8;
+}
+
+.age, .date {
+  margin: 8px 0;
+  padding: 10px 20px;
+  border: none;
+  background-color: #d81b60;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.brac{
+  width: 400px;
+  border: 6px solid white;
+  border-radius: 10px;
+}
+.brac:hover {
+content: url(image/bracelet.png);
+}
+.hearts{
+  width: 400px;
+  border: 6px solid white;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+.hearts:hover {
+content: url(image/heart.png);
+}
+footer{
+  margin-bottom: 20px;
+}
